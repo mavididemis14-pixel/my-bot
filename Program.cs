@@ -8,8 +8,6 @@ using Telegram.Bot.Types.Enums;
 
 Console.WriteLine("Бот запущен...");
 
-string token = "9287846474:AAFesIkduDd8mlj3J5QQt6fGXIE62y7RXHM";
-
 var bot = new TelegramBotClient(token);
 var saved = new Dictionary<long, List<Tovar>>();
 
